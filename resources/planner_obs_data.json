@@ -251,19 +251,19 @@
     ],
     "Semaine 4 : Périphériques et logiciels": [
         {
-            "title": "Installation de périphérique",
-            "description": "Installer une imprimante Wifi, des haut-parleurs Bluetooth et un scanner",
+            "title": "Préparation d'un poste de travail et installation de périphériques",
+            "description": "Préparation d'un poste de travail et installation de périphériques",
             "references": [
                 {
-                    "url": "https://orifcloud.orif.ch/index.php/s/wZcxrxoRjDyNZMW",
-                    "alias": "Installation de périphérique"
+                    "url": "https://orifcloud.orif.ch/index.php/s/Wjync74zbyokmsj",
+                    "alias": "Installation de périphériques et préparation d'un poste de travail"
                 }
             ],
             "checklist": [
-                "Installer l'imprimante Wifi",
-                "Installer les haut-parleurs Bluetooth",
-                "Installer le scanner",
-                "Contrôle par un formateur"
+                "Faire les recherches et la documentation",
+                "Installer Windows sur l'ordinateur portable",
+                "Préparer une place de travail et tous les périphériques",
+                "Configurer les fonctionnalités avancées de l'imprimante"
             ]
         },
         {
